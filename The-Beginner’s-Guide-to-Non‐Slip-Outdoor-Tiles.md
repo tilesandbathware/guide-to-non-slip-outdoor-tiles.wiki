@@ -3,7 +3,7 @@ When it comes to designing outdoor spaces, safety should always be a top priorit
 ![Guide to Non-Slip Outdoor Tiles](https://i2.paste.pics/88aedb15b32900fe284dfc7b94f89a1b.png)
 
 ## Understanding Non-Slip Outdoor Tiles
-[non slip outdoor tiles](https://goo.gl/maps/LuUvTReCfRNeHjAXA) tiles are specially designed to provide traction and grip, even when wet or damp. They are typically made from materials such as porcelain, ceramic, or natural stone and feature textured or rough surfaces that enhance their slip resistance. These tiles are specifically engineered to withstand outdoor elements while offering a safe and visually appealing flooring option.
+[Non slip outdoor tiles](https://goo.gl/maps/LuUvTReCfRNeHjAXA) tiles are specially designed to provide traction and grip, even when wet or damp. They are typically made from materials such as porcelain, ceramic, or natural stone and feature textured or rough surfaces that enhance their slip resistance. These tiles are specifically engineered to withstand outdoor elements while offering a safe and visually appealing flooring option.
 
 ## Benefits of Non-Slip Outdoor Tiles
 **Safety First**
